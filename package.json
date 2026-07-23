@@ -1,0 +1,48 @@
+{
+  "name": "forge-app",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@hookform/resolvers": "latest",
+    "@radix-ui/react-accordion": "latest",
+    "@radix-ui/react-dialog": "latest",
+    "@radix-ui/react-dropdown-menu": "latest",
+    "@radix-ui/react-select": "latest",
+    "@radix-ui/react-tabs": "latest",
+    "@radix-ui/react-tooltip": "latest",
+    "autoprefixer": "^10.5.4",
+    "axios": "latest",
+    "canvas-confetti": "^1.9.2",
+    "class-variance-authority": "latest",
+    "clsx": "latest",
+    "date-fns": "latest",
+    "framer-motion": "latest",
+    "lucide-react": "^0.344.0",
+    "postcss": "^8.5.22",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hook-form": "latest",
+    "react-is": "latest",
+    "react-router-dom": "^6.22.3",
+    "react-scripts": "5.0.1",
+    "recharts": "latest",
+    "socket.io-client": "^4.7.5",
+    "tailwind-merge": "latest",
+    "tailwindcss": "^3.4.19",
+    "zod": "latest"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version"
+    ]
+  }
+}
