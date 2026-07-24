@@ -9,7 +9,7 @@ export function SocketProvider({ children }) {
   const socketRef = useRef(null);
 
   useEffect(() => {
-    io(API_URL, {
+  const socket =  io(API_URL, {
   path: '/api/socket.io/',
   transports: ['websocket'],
   reconnection: true
