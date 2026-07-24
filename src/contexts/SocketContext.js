@@ -9,10 +9,11 @@ export function SocketProvider({ children }) {
   const socketRef = useRef(null);
 
   useEffect(() => {
-    const socket = io(API_URL, {
-      transports: ['websocket', 'polling'],
-      reconnection: true
-    });
+    io(API_URL, {
+  path: '/api/socket.io/',
+  transports: ['websocket'],
+  reconnection: true
+})
     socketRef.current = socket;
 
     const handleConnect = () => setIsConnected(true);

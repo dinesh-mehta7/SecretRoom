@@ -13,8 +13,9 @@ app.use(express.json());
 
 const server = http.createServer(app);
 const io = new Server(server, {
-  cors: { origin: '*' }
-});
+    cors: { origin: '*' },
+    path: '/api/socket.io/'
+  });
 
 // ---- In-memory store (shared across all clients that hit this server) ----
 // rooms: Map<roomId, Room>
